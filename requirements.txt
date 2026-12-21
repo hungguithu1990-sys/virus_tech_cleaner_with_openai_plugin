@@ -1,4 +1,5 @@
 fastapi
 uvicorn[standard]
 pydantic
-mcp
+openai
+mcp<2
